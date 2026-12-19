@@ -1,0 +1,11 @@
+{
+  "base": "http://127.0.0.1:11434/v1",
+  "model": "your-installed-model",
+  "timeout": 30,
+  "max": 1024,
+  "retries": 0,
+  "inputPrice": 0,
+  "outputPrice": 0,
+  "benefit": 0.01,
+  "protect": "customer,archive"
+}

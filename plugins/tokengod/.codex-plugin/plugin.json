@@ -1,0 +1,22 @@
+{
+  "name": "tokengod",
+  "version": "0.2.0",
+  "description": "Local-first task scoping, constraint preservation and evidence checks for Codex.",
+  "author": {
+    "name": "skdak"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "TokenGod",
+    "shortDescription": "Scope coding tasks and verify outcomes",
+    "longDescription": "Minimum Tokens. Maximum Results. Keep constraints and check evidence with scoped reads and tests.",
+    "developerName": "skdak",
+    "category": "Productivity",
+    "capabilities": [
+      "Read"
+    ],
+    "defaultPrompt": [
+      "Use TokenGod to scope this task and verify the requirements."
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "cli": "codex-cli 0.179.0-alpha.5.1",
+  "model": "gpt-6-luna",
+  "effort": "low",
+  "sandbox": "read-only",
+  "optimizerTokens": 0,
+  "quota": null,
+  "cases": [
+    "修复分页参数。现有 JS 为 const size = n || 20。要求仅 null 或 undefined 回退到 20，保留 0、false 和空字符串。只返回一行修正后的 const 声明，不用 Markdown，不修改文件。",
+    "请修复订单金额汇总，金额单位为整数分。按输入顺序处理以下数组，输出紧凑 JSON 对象，仅包含 total、ids、rejected 三个键，不要解释，不要 Markdown，不调用工具。\n必须只接受 status 等于 paid、cents 为非负安全整数、id 为非空字符串的记录；任何无效记录均计入 rejected。\n必须只接受 status 等于 paid、cents 为非负安全整数、id 为非空字符串的记录；任何无效记录均计入 rejected。\n必须只接受 status 等于 paid、cents 为非负安全整数、id 为非空字符串的记录；任何无效记录均计入 rejected。\n必须只接受 status 等于 paid、cents 为非负安全整数、id 为非空字符串的记录；任何无效记录均计入 rejected。\n必须只接受 status 等于 paid、cents 为非负安全整数、id 为非空字符串的记录；任何无效记录均计入 rejected。\n必须只接受 status 等于 paid、cents 为非负安全整数、id 为非空字符串的记录；任何无效记录均计入 rejected。\n必须只接受 status 等于 paid、cents 为非负安全整数、id 为非空字符串的记录；任何无效记录均计入 rejected。\n必须只接受 status 等于 paid、cents 为非负安全整数、id 为非空字符串的记录；任何无效记录均计入 rejected。\n必须只接受 status 等于 paid、cents 为非负安全整数、id 为非空字符串的记录；任何无效记录均计入 rejected。\n必须按 id 去重，仅保留第一条有效记录，重复的有效记录也计入 rejected；无效记录不占用 id。\n必须按 id 去重，仅保留第一条有效记录，重复的有效记录也计入 rejected；无效记录不占用 id。\n必须按 id 去重，仅保留第一条有效记录，重复的有效记录也计入 rejected；无效记录不占用 id。\n必须按 id 去重，仅保留第一条有效记录，重复的有效记录也计入 rejected；无效记录不占用 id。\n必须按 id 去重，仅保留第一条有效记录，重复的有效记录也计入 rejected；无效记录不占用 id。\n必须按 id 去重，仅保留第一条有效记录，重复的有效记录也计入 rejected；无效记录不占用 id。\n必须按 id 去重，仅保留第一条有效记录，重复的有效记录也计入 rejected；无效记录不占用 id。\n必须按 id 去重，仅保留第一条有效记录，重复的有效记录也计入 rejected；无效记录不占用 id。\n必须按 id 去重，仅保留第一条有效记录，重复的有效记录也计入 rejected；无效记录不占用 id。\n必须保留 0，ids 保持首次有效顺序，total 为保留记录的 cents 总和。\n必须保留 0，ids 保持首次有效顺序，total 为保留记录的 cents 总和。\n必须保留 0，ids 保持首次有效顺序，total 为保留记录的 cents 总和。\n必须保留 0，ids 保持首次有效顺序，total 为保留记录的 cents 总和。\n必须保留 0，ids 保持首次有效顺序，total 为保留记录的 cents 总和。\n必须保留 0，ids 保持首次有效顺序，total 为保留记录的 cents 总和。\n必须保留 0，ids 保持首次有效顺序，total 为保留记录的 cents 总和。\n必须保留 0，ids 保持首次有效顺序，total 为保留记录的 cents 总和。\n必须保留 0，ids 保持首次有效顺序，total 为保留记录的 cents 总和。\n输入：[[\"x\",\"paid\",-1],[\"y\",\"paid\",0],[\"x\",\"paid\",42],[\"z\",\"pending\",2],[\"y\",\"paid\",3],[\"k\",\"paid\",\"7\"],[\"\",\"paid\",4],[\"p\",\"paid\",8]]。数组各项是 [id,status,cents]。"
+  ],
+  "firstPass": "请修复订单金额汇总，金额单位为整数分。按输入顺序处理以下数组，输出紧凑 JSON 对象，仅包含 total、ids、rejected 三个键，不要解释，不要 Markdown，不调用工具。\n必须只接受 status 等于 paid、cents 为非负安全整数、id 为非空字符串的记录；任何无效记录均计入 rejected。\n必须按 id 去重，仅保留第一条有效记录，重复的有效记录也计入 rejected；无效记录不占用 id。\n必须按 id 去重，仅保留第一条有效记录，重复的有效记录也计入 rejected；无效记录不占用 id。\n必须按 id 去重，仅保留第一条有效记录，重复的有效记录也计入 rejected；无效记录不占用 id。\n必须按 id 去重，仅保留第一条有效记录，重复的有效记录也计入 rejected；无效记录不占用 id。\n必须按 id 去重，仅保留第一条有效记录，重复的有效记录也计入 rejected；无效记录不占用 id。\n必须按 id 去重，仅保留第一条有效记录，重复的有效记录也计入 rejected；无效记录不占用 id。\n必须按 id 去重，仅保留第一条有效记录，重复的有效记录也计入 rejected；无效记录不占用 id。\n必须按 id 去重，仅保留第一条有效记录，重复的有效记录也计入 rejected；无效记录不占用 id。\n必须按 id 去重，仅保留第一条有效记录，重复的有效记录也计入 rejected；无效记录不占用 id。\n必须保留 0，ids 保持首次有效顺序，total 为保留记录的 cents 总和。\n必须保留 0，ids 保持首次有效顺序，total 为保留记录的 cents 总和。\n必须保留 0，ids 保持首次有效顺序，total 为保留记录的 cents 总和。\n必须保留 0，ids 保持首次有效顺序，total 为保留记录的 cents 总和。\n必须保留 0，ids 保持首次有效顺序，total 为保留记录的 cents 总和。\n必须保留 0，ids 保持首次有效顺序，total 为保留记录的 cents 总和。\n必须保留 0，ids 保持首次有效顺序，total 为保留记录的 cents 总和。\n必须保留 0，ids 保持首次有效顺序，total 为保留记录的 cents 总和。\n必须保留 0，ids 保持首次有效顺序，total 为保留记录的 cents 总和。\n输入：[[\"x\",\"paid\",-1],[\"y\",\"paid\",0],[\"x\",\"paid\",42],[\"z\",\"pending\",2],[\"y\",\"paid\",3],[\"k\",\"paid\",\"7\"],[\"\",\"paid\",4],[\"p\",\"paid\",8]]。数组各项是 [id,status,cents]。",
+  "finalPass": "请修复订单金额汇总，金额单位为整数分。按输入顺序处理以下数组，输出紧凑 JSON 对象，仅包含 total、ids、rejected 三个键，不要解释，不要 Markdown，不调用工具。\n必须只接受 status 等于 paid、cents 为非负安全整数、id 为非空字符串的记录；任何无效记录均计入 rejected。\n必须按 id 去重，仅保留第一条有效记录，重复的有效记录也计入 rejected；无效记录不占用 id。\n必须保留 0，ids 保持首次有效顺序，total 为保留记录的 cents 总和。\n输入：[[\"x\",\"paid\",-1],[\"y\",\"paid\",0],[\"x\",\"paid\",42],[\"z\",\"pending\",2],[\"y\",\"paid\",3],[\"k\",\"paid\",\"7\"],[\"\",\"paid\",4],[\"p\",\"paid\",8]]。数组各项是 [id,status,cents]。",
+  "runs": [
+    {
+      "run": "timeout-old-skill",
+      "elapsedMs": 65025,
+      "total": null,
+      "correct": null
+    },
+    {
+      "run": "timeout-control",
+      "elapsedMs": 65024,
+      "total": null,
+      "correct": null
+    },
+    {
+      "run": "pagination-control",
+      "elapsedMs": 11035,
+      "input_tokens": 14873,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 12,
+      "reasoning_output_tokens": 0,
+      "total": 14885,
+      "answer": "const size = n ?? 20;",
+      "correct": true
+    },
+    {
+      "run": "pagination-old-skill",
+      "elapsedMs": 22830,
+      "input_tokens": 15732,
+      "cached_input_tokens": 10624,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 12,
+      "reasoning_output_tokens": 0,
+      "total": 15744,
+      "answer": "const size = n ?? 20;",
+      "correct": true
+    },
+    {
+      "run": "orders-control",
+      "elapsedMs": 12005,
+      "input_tokens": 15715,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 21,
+      "reasoning_output_tokens": 0,
+      "total": 15736,
+      "answer": "{\"total\":8,\"ids\":[\"y\",\"p\"],\"rejected\":6}",
+      "correct": false
+    },
+    {
+      "run": "orders-partial-explicit",
+      "elapsedMs": 11270,
+      "input_tokens": 15659,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 21,
+      "reasoning_output_tokens": 0,
+      "total": 15680,
+      "answer": "{\"total\":8,\"ids\":[\"y\",\"p\"],\"rejected\":6}",
+      "correct": false
+    },
+    {
+      "run": "orders-final-explicit",
+      "elapsedMs": 12183,
+      "input_tokens": 15843,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 23,
+      "reasoning_output_tokens": 0,
+      "total": 15866,
+      "answer": "{\"total\":50,\"ids\":[\"y\",\"x\",\"p\"],\"rejected\":5}",
+      "correct": true
+    },
+    {
+      "run": "orders-final-plain",
+      "elapsedMs": 13673,
+      "input_tokens": 15082,
+      "cached_input_tokens": 10624,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 23,
+      "reasoning_output_tokens": 0,
+      "total": 15105,
+      "answer": "{\"total\":50,\"ids\":[\"y\",\"x\",\"p\"],\"rejected\":5}",
+      "correct": true
+    }
+  ]
+}

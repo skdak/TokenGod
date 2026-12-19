@@ -1,0 +1,20 @@
+{
+  "name": "tokengod",
+  "private": true,
+  "version": "0.2.0",
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test.js",
+    "bench": "node bench.js"
+  },
+  "author": "skdak (https://github.com/skdak)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/skdak/TokenGod.git"
+  }
+}
